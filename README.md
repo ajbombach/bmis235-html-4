@@ -4,8 +4,9 @@
 
 ## My path
 Path 1 · By hand, and I picked this pathway because I think the AI path is too easy, and it can do almost the whole project for you. I think doing this path will help me learn the process of this programming better, which I think will help me more in the long run instead of just asking AI to give me everything I want. 
+I also used our html-1 rubric for our first project, since it was blank for the most part, but still formatted in a minimalistic way.
 
 ## By hand vs by AI
-**I made:** (pages, menu, styles, the blocks you adapted…)
-**AI made:** the color codes I wanted.
+**I made:** The style for the original page, With the cursive <h1> and the normal <h2> and body text.
+**AI made:** the color codes I wanted, as well as gave me font recommendations (I asked for a cursive font and it gave me Parisienne).
 **I checked it by:** (how you tested that every page and link works)
