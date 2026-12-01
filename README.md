@@ -33,7 +33,7 @@ I used AI to give me fun facts about each city/region.
 
 I also needed a bit of help to space out the list on the bottom of my homepage (index.html), so I asked AI to explain how to do that, and it told me to add a margin to the list style.
 
-I also used AI to help me with the library blocks. When I added them in they messed my whole home page up, and I had zero clue on how to fix it.
+I also used AI to help me with the card/picture library block. When I added it in initially I misplaced the style block, so I had a little bit of trouble until I realized I pasted the style sheet in the wrong spot. 
 
 **I checked it by:**
 
