@@ -13,9 +13,9 @@ I also used our html-1 starter sheet from our first project, since it was blank 
 
 The style for all of the pages (font, color, spacing, etc.).
 
-I also created all of the other html  pages (Boston, San Diego, and Hawaii), that can be accessed by clicking each city's/region's picture. 
+I created all of the other html  pages (Boston, San Diego, and Hawaii), that can be accessed by clicking each city's/region's picture. 
 
-I also created a home button that can be clicked to bring you back to the homepage (in this case index.html).
+I created a home button that can be clicked to bring you back to the homepage (in this case index.html).
 
 Another thing I added into this html are comments above my blocks, to try to explain what I specifically added on top of the base layer I used initially.
 
@@ -29,7 +29,7 @@ I couldn't figure out how to center my images on their html pages, so I had to a
 
 I used AI to give me fun facts about each city/region.
 
-I also needed a bit of help to place out the list on the bottom of my homepage, so I asked AI to explain how to do that, and it just told me to add a margin to the list style.
+I also needed a bit of help to space out the list on the bottom of my homepage (index.html), so I asked AI to explain how to do that, and it told me to add a margin to the list style.
 
 **I checked it by:**
 
@@ -37,4 +37,4 @@ Repeatedly checking the commits after I would add code.
 
 If the code didnt work out I would reference other html projects where I did the same thing I was trying to achieve in this page (For example, making working buttons).
 
-If these both ended up not working, I would ask AI, but that was used minimally, and just for the things listed above in the "AI made" section.
+If these both ended up not working, I would ask AI, but that was used minimally (just for the things listed above in the "AI made" section).
