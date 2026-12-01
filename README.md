@@ -1,5 +1,5 @@
 # HTML-4: AJ's Favorite Travel Destinations
-**By:** AJBombach
+**By:** AJ Bombach
 **Live site:** YOUR LIVE LINK
 
 ## My path
