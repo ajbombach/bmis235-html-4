@@ -33,6 +33,8 @@ I used AI to give me fun facts about each city/region.
 
 I also needed a bit of help to space out the list on the bottom of my homepage (index.html), so I asked AI to explain how to do that, and it told me to add a margin to the list style.
 
+I used AI to help me with the library blocks, since when I would integrate them into my code it would mess everything up. I had no idea how to fix the issue so I asked AI and it have me a block to put into the style sheet.
+
 **I checked it by:**
 
 Repeatedly checking the commits after I would add code. 
