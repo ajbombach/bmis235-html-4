@@ -8,11 +8,16 @@ Path 1 · By hand, and I picked this pathway because I think the AI path is too 
 I also used our html-1 starter sheet from our first project, since it was blank for the most part, but still formatted in a minimalistic way.
 
 ## By hand vs by AI
-**I made:** The style for the original page, With the cursive h1 and the normal h1 and body text.
+**I made:** 
+
+The style for the original page, With the cursive h1 and the normal h1 and body text.
+
 I also created all of the other specific pages (Boston, San Diego, and Hawaii), that can be accessed by clicking each picture. 
+
 Another thing I added into this html are comments above my blocks, to try to explain what I specifically added on top of the base layer I started working on.
 
 **AI made:** 
+
 The color codes I wanted, as well as font recommendations (I asked for a cursive font and it gave me Parisienne).
 
 I also was not sure how to create a working button so that the html would change when I clicked the image, so I asked AI that, and just figured out I can do it with a simple anchor tag. 
@@ -25,4 +30,8 @@ I also needed a bit of help to place out the list on the bottom of my homepage, 
 
 **I checked it by:**
 
-Repeatedly checking the commits after I would add code. If the code didnt work out I would reference other html projects where I did the same thing I was trying to achieve in this page (For example, making working buttons).
+Repeatedly checking the commits after I would add code. 
+
+If the code didnt work out I would reference other html projects where I did the same thing I was trying to achieve in this page (For example, making working buttons).
+
+If these both ended up not working, I would ask AI, but that was used minimally, and just for the things listed above in the "AI made" section.
