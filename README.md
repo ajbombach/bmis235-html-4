@@ -4,17 +4,20 @@
 **Live site:** YOUR LIVE LINK
 
 ## My path
-Path 1 · By hand, and I picked this pathway because I think the AI path is too easy, and it can do almost the whole project for you. I think doing this path will help me learn the process of this programming better, which I think will help me more in the long run instead of just asking AI to give me everything I want. 
-I also used our html-1 starter sheet from our first project, since it was blank for the most part, but still formatted in a minimalistic way.
+Path 1 · By hand, and I picked this pathway because I think the AI path is too easy, and it can essentially do the whole project for you. I think doing this path will help me learn the process behind the coding better, which will help me more in the long run instead of just asking AI to give me everything I want. 
+
+I also used our html-1 starter sheet from our first project, since it was blank for the most part, but still formatted in a minimalistic way so that I had a starting point.
 
 ## By hand vs by AI
 **I made:** 
 
-The style for the original page, With the cursive h1 and the normal h1 and body text.
+The style for all of the pages (font, color, spacing, etc.).
 
-I also created all of the other specific pages (Boston, San Diego, and Hawaii), that can be accessed by clicking each picture. 
+I also created all of the other html  pages (Boston, San Diego, and Hawaii), that can be accessed by clicking each city's/region's picture. 
 
-Another thing I added into this html are comments above my blocks, to try to explain what I specifically added on top of the base layer I started working on.
+I also created a home button that can be clicked to bring you back to the homepage (in this case index.html).
+
+Another thing I added into this html are comments above my blocks, to try to explain what I specifically added on top of the base layer I used initially.
 
 **AI made:** 
 
