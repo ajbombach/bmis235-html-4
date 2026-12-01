@@ -3,7 +3,7 @@
 
 **Live site:** 
 
-https://ajbombach.github.io/bmis235-html-4/
+
 
 ## My path
 Path 1 · By hand, and I picked this pathway because I think the AI path is too easy, and it can essentially do the whole project for you. I think doing this path will help me learn the process behind the coding better, which will help me more in the long run instead of just asking AI to give me everything I want. 
